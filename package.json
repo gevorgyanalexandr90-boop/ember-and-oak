@@ -1,0 +1,15 @@
+{
+  "name": "ember-oak-backend",
+  "version": "1.0.0",
+  "description": "Backend for the Ember & Oak restaurant website: menu, opening hours, reservations and an admin dashboard.",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/smoke.js && node test/redis.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
